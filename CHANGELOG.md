@@ -1,3 +1,7 @@
+# 1.2.3
+
+- [MAINTENANCE]: Migrate to vitest and TypeScript 7
+
 # 1.2.2
 
 - [FIX]: Include compiled files to package
