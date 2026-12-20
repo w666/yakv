@@ -1,3 +1,4 @@
+import { describe, expect, test } from 'vitest';
 import KVStore from '../src/kvStore';
 import { retryAssertEqual, sleep } from './testUtils';
 

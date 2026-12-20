@@ -4,6 +4,6 @@ coverage
 tsconfig.json
 .prettierrc
 .github
-jest*
+vitest*
 testServer.ts
 test-perf

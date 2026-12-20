@@ -1,4 +1,5 @@
 import axios, { isAxiosError } from 'axios';
+import { expect } from 'vitest';
 
 /**
  * Await for specified amount of time

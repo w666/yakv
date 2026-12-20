@@ -1,3 +1,4 @@
+import { describe, test } from 'vitest';
 import KVStore from '../src/kvStore';
 
 function getPercentile(latencyArr: number[], percentile: number) {
